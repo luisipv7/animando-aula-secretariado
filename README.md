@@ -23,11 +23,6 @@ Funciona com o teclado real ou clicando nas teclas 3D (Ctrl, Shift, Alt e Win fi
 **Aula 13 – Escritório sustentável** (`index.html?aula=13`)
 São 18h30. O aluno encontra 7 desperdícios (monitor ligado, ar-condicionado com a janela aberta, luzes acesas, impressora imprimindo e-mails, pilhas e mouse no lixo comum, toner no chão, carregador na tomada). O medidor de consumo cai a cada correção, e cada correção vira uma linha do plano de ação (Meta / Ação / Prazo) do briefing de `Aula_13`. O aluno escolhe a área responsável (Administração, Infraestrutura ou Gestão de Pessoas) e pode exportar a tabela em CSV ou copiá-la para o Word/Excel.
 
-## Usar e publicar
-
-- Offline: abra `index.html` com dois cliques (Chrome ou Edge atualizados, com WebGL).
-- GitHub Pages: envie todo o conteúdo desta pasta para um repositório e ative *Settings → Pages → Deploy from a branch (main, /root)*.
-- Links para os slides: `index.html?aula=01`, `?aula=03`, `?aula=05`, `?aula=08`, `?aula=13`.
 
 ## Editar
 
