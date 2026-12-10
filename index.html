@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Escritório 3D – Secretariado · Educação Digital</title>
+  <meta name="description" content="Atividades 3D para o curso de Secretariado: ergonomia (NR-17), atalhos de teclado, recepção segura (LGPD e antifraude) e escritório sustentável.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%A2%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/escritorio.css">
+</head>
+<body data-aula="inicio">
+  <header id="top">
+    <div class="brand">🏢 Escritório <b>3D</b></div>
+    <nav id="tabs">
+      <button data-go="inicio">🏠 Início</button>
+      <button data-go="01">🪑 01 Ergonomia</button>
+      <button data-go="03">⌨️ 03 Atalhos</button>
+      <button data-go="05">🛡️ 05/08 Recepção segura</button>
+      <button data-go="13">🌿 13 Sustentável</button>
+    </nav>
+    <button id="btnHelp" title="Ajuda">❔</button>
+  </header>
+  <main id="wrap">
+    <aside id="panel"></aside>
+    <section id="stage">
+      <div id="view">
+        <button id="btnCam" title="Reenquadrar a cena">🎥</button>
+        <div id="tip" hidden></div>
+      </div>
+    </section>
+  </main>
+  <div id="toasts"></div>
+  <div id="modal" hidden></div>
+  <div id="loading"><div class="box"><div class="spin"></div>Carregando o escritório 3D…</div></div>
+  <noscript>Este laboratório precisa de JavaScript ativado.</noscript>
+  <script src="dados.js"></script>
+  <script src="js/escritorio.min.js"></script>
+</body>
+</html>
